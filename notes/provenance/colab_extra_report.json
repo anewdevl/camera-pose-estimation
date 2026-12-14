@@ -1,0 +1,150 @@
+{
+ "source": "Google Colab, NVIDIA A100 40 GB, 2026-11-15; measured in-process with torch.cuda.max_memory_allocated / max_memory_reserved unless stated",
+ "archives": {
+  "dtp_extra_tracks.zip": "9c0380bea223947ec7a24e96574139d3b2364d7c9dfb009f4693a0e321dfe9ba",
+  "dtp_extra_depth.zip": "09ee5757fc60d72b09b12b8cb84d8d4c00f930adebcf03322bd15e52acbc1845"
+ },
+ "A_trackers_longest_clip_cap02_846_frames": {
+  "tapir_default_batch": {
+   "allocated_gb": 16.71,
+   "reserved_gb": 27.43,
+   "seconds": 59.9,
+   "max_abs_uv_diff_px_vs_saved": 0.00073,
+   "vis_disagree_frac": 0.0
+  },
+  "tapir_point_batch_64": {
+   "allocated_gb": 16.72,
+   "reserved_gb": 27.41,
+   "seconds": 58.6,
+   "max_abs_uv_diff_px_vs_saved": 0.00061,
+   "vis_disagree_frac": 0.0
+  },
+  "locotrack_default_batch": {
+   "allocated_gb": 17.48,
+   "reserved_gb": 28.46,
+   "seconds": 38.9,
+   "max_abs_uv_diff_px_vs_saved": 0.0,
+   "vis_disagree_frac": 0.0
+  },
+  "locotrack_point_batch_64": {
+   "allocated_gb": 17.82,
+   "reserved_gb": 27.59,
+   "seconds": 38.8,
+   "max_abs_uv_diff_px_vs_saved": 130.97,
+   "p99_uv_diff_px": 0.21,
+   "vis_disagree_frac": 6.7e-05
+  }
+ },
+ "F_trackers_longest_clip_process_capped_at_24GB": {
+  "note": "torch.cuda.set_per_process_memory_fraction(24e9 / total); default batches",
+  "tapir": {
+   "ok": true,
+   "allocated_gb": 16.71,
+   "reserved_gb": 23.39,
+   "seconds": 59.9,
+   "max_abs_uv_diff_px_vs_saved": 0.00061,
+   "vis_disagree_frac": 0.0
+  },
+  "locotrack": {
+   "ok": true,
+   "allocated_gb": 17.48,
+   "reserved_gb": 23.94,
+   "seconds": 38.9,
+   "max_abs_uv_diff_px_vs_saved": 0.0,
+   "vis_disagree_frac": 0.0
+  }
+ },
+ "C_cotracker3_offline_same_queries": {
+  "note": "official scaled_offline.pth, window_len 60, whole clip in one pass, forward from each query frame, 384x512 input, fp16 autocast, 6x6 support grid per query batch, vis rule vis*conf>0.6; query batch halved on out-of-memory",
+  "cap04_tabletop3/full": {
+   "allocated_gb": 27.31,
+   "reserved_gb": 38.11,
+   "seconds": 33.7,
+   "query_batch": 250,
+   "frames": 640,
+   "points": 2923,
+   "visible_per_frame_median": 623.0
+  },
+  "cap03_tabletop2/full": {
+   "allocated_gb": 26.36,
+   "reserved_gb": 37.66,
+   "seconds": 33.3,
+   "query_batch": 250,
+   "frames": 624,
+   "points": 3000,
+   "visible_per_frame_median": 795.0
+  },
+  "cap02_tabletop1/full": {
+   "allocated_gb": 28.52,
+   "reserved_gb": 41.84,
+   "seconds": 67.6,
+   "query_batch": 120,
+   "frames": 846,
+   "points": 2863,
+   "visible_per_frame_median": 1319.0
+  },
+  "cap01_14pro/easy": {
+   "allocated_gb": 26.23,
+   "reserved_gb": 36.22,
+   "seconds": 19.2,
+   "query_batch": 500,
+   "frames": 450,
+   "points": 3000,
+   "visible_per_frame_median": 400.5
+  },
+  "cap01_14pro/medium": {
+   "allocated_gb": 26.23,
+   "reserved_gb": 36.22,
+   "seconds": 19.1,
+   "query_batch": 500,
+   "frames": 450,
+   "points": 3000,
+   "visible_per_frame_median": 459.0
+  },
+  "cap01_14pro/hard": {
+   "allocated_gb": 26.23,
+   "reserved_gb": 36.22,
+   "seconds": 19.3,
+   "query_batch": 500,
+   "frames": 450,
+   "points": 3000,
+   "visible_per_frame_median": 461.5
+  }
+ },
+ "E_track_py_from_scratch_cap04": {
+  "returncode": 0,
+  "wrote_tracks": true,
+  "seconds": 149.8,
+  "peak_gpu_mib_nvidia_smi": 3796,
+  "note": "scripts/track.py (CoTracker3 online) end to end on 640 frames; output shipped as tracks_fromscratch.npz"
+ },
+ "D_video_depth_anything_large_streaming": {
+  "note": "metric VDA Large (vitl), streaming mode, scripts/infer_depth.py --vda-encoder vitl; peak is device-wide nvidia-smi",
+  "cap04_tabletop3": {
+   "seconds": 78.5,
+   "peak_gpu_mib_nvidia_smi": 6791,
+   "median_ratio_to_lidar": 1.759
+  },
+  "cap03_tabletop2": {
+   "seconds": 69.6,
+   "peak_gpu_mib_nvidia_smi": 6791,
+   "median_ratio_to_lidar": 2.662
+  },
+  "cap02_tabletop1": {
+   "seconds": 89.4,
+   "peak_gpu_mib_nvidia_smi": 6791,
+   "median_ratio_to_lidar": 3.291
+  },
+  "cap01_14pro": {
+   "seconds": 181.1,
+   "peak_gpu_mib_nvidia_smi": 6791,
+   "median_ratio_to_lidar_hard": 1.294
+  }
+ },
+ "pseudo_gt_peak_gpu_gb_60_frames": {
+  "note": "torch.cuda.max_memory_allocated in the notebook kernel, new captures, 2026-11-15",
+  "vggt": 11.2,
+  "pi3x": 17.42,
+  "mapanything": 25.85
+ }
+}

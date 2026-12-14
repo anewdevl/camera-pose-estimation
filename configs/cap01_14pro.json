@@ -1,0 +1,10 @@
+{
+  "capture": "data/cap01_14pro",
+  "device": "iPhone 14 Pro",
+  "segments": {
+    "easy":   {"start": 2250, "end": 2700, "note": "smooth translation, w_max 25 deg/s"},
+    "medium": {"start": 1575, "end": 2025, "note": "76 deg net turn, w_p95 36 deg/s"},
+    "hard":   {"start": 3375, "end": 3825, "note": "fast motion, w_max 93 deg/s"}
+  },
+  "depth": {"min_conf": 2, "max_depth": 4.5, "edge_px": 2}
+}

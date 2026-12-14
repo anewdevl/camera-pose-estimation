@@ -1,0 +1,241 @@
+{
+  "capture": "cap01_14pro",
+  "segment": "medium",
+  "config": {
+    "tracks": "tracks.npz",
+    "depth": {
+      "source": "lidar",
+      "sampling": "bilinear",
+      "lidar_confidence_with_model_depth": false
+    },
+    "filters": {
+      "visibility": true,
+      "track_conf_min": null,
+      "depth_min": 0.0,
+      "depth_max": 4.5,
+      "lidar_conf_min": 2,
+      "edge_tol": 0.05,
+      "edge_band_m": null
+    },
+    "solver": {
+      "method": "ransac_kabsch",
+      "refit": true,
+      "thresh": 0.03,
+      "iters": 256,
+      "min_inliers": 6,
+      "seed": 0
+    },
+    "chaining": {
+      "mode": "keyframe",
+      "kf_step": 5,
+      "step": 1
+    }
+  },
+  "n_frames": 450,
+  "n_failed_pairs": 0,
+  "median_inliers": 272.0,
+  "kept": {
+    "visibility": 0.30677317928881964,
+    "depth_range": 0.9963175462294901,
+    "lidar_confidence": 0.8028060412988055,
+    "edge_guard": 0.9506850862351146,
+    "combined": 0.24612621999290019,
+    "n_all_tracked": 867628
+  },
+  "references": {
+    "pi3x_k": {
+      "sim3": {
+        "alignment": "sim3",
+        "n_frames": 45,
+        "scale": 0.9048585062663685,
+        "metric_scale": 1.1136054031874831,
+        "translation_units": "metres",
+        "ate_rmse_cm": 3.30887309649078,
+        "rpe_step": {
+          "delta_samples": 1,
+          "delta_frames": 10.0,
+          "n_pairs": 44,
+          "trans_rmse_cm": 1.4155004318697817,
+          "rot_rmse_deg": 0.47032707373936494
+        },
+        "rpe_1s": {
+          "delta_samples": 3,
+          "delta_frames": 31.0,
+          "n_pairs": 42,
+          "trans_rmse_cm": 2.7498906364911435,
+          "rot_rmse_deg": 0.976761079186375
+        },
+        "drift": {
+          "final_trans_cm": 12.868828206894369,
+          "final_rot_deg": 6.117693814310523,
+          "final_trans_pct": 4.262509418229236,
+          "max_trans_cm": 12.868828206894369,
+          "path_length_m": 3.019073260427055
+        }
+      },
+      "kind": "pseudo_gt",
+      "metric_scale_source": "arkit_sim3"
+    },
+    "mapanything_k": {
+      "sim3": {
+        "alignment": "sim3",
+        "n_frames": 45,
+        "scale": 0.9968438711065509,
+        "metric_scale": 1.0,
+        "translation_units": "metres",
+        "ate_rmse_cm": 7.092819785132801,
+        "rpe_step": {
+          "delta_samples": 1,
+          "delta_frames": 10.0,
+          "n_pairs": 44,
+          "trans_rmse_cm": 5.672669187248219,
+          "rot_rmse_deg": 1.229235168485331
+        },
+        "rpe_1s": {
+          "delta_samples": 3,
+          "delta_frames": 31.0,
+          "n_pairs": 42,
+          "trans_rmse_cm": 8.100871273801328,
+          "rot_rmse_deg": 2.1913234330985594
+        },
+        "drift": {
+          "final_trans_cm": 16.193915699655484,
+          "final_rot_deg": 9.31101875246935,
+          "final_trans_pct": 4.648040222299597,
+          "max_trans_cm": 18.688845441366393,
+          "path_length_m": 3.484030887246414
+        }
+      },
+      "kind": "pseudo_gt",
+      "metric_scale_source": "metric"
+    },
+    "mapanything_kd": {
+      "sim3": {
+        "alignment": "sim3",
+        "n_frames": 45,
+        "scale": 1.1102708677536803,
+        "metric_scale": 1.0,
+        "translation_units": "metres",
+        "ate_rmse_cm": 6.052011170393822,
+        "rpe_step": {
+          "delta_samples": 1,
+          "delta_frames": 10.0,
+          "n_pairs": 44,
+          "trans_rmse_cm": 3.6860524469296725,
+          "rot_rmse_deg": 1.136793030676072
+        },
+        "rpe_1s": {
+          "delta_samples": 3,
+          "delta_frames": 31.0,
+          "n_pairs": 42,
+          "trans_rmse_cm": 5.886683168344783,
+          "rot_rmse_deg": 2.26512654810387
+        },
+        "drift": {
+          "final_trans_cm": 14.249505986017386,
+          "final_rot_deg": 9.587930155968886,
+          "final_trans_pct": 3.9516569047779244,
+          "max_trans_cm": 18.591946087650573,
+          "path_length_m": 3.605957280549431
+        }
+      },
+      "kind": "pseudo_gt",
+      "metric_scale_source": "metric"
+    },
+    "vggt": {
+      "sim3": {
+        "alignment": "sim3",
+        "n_frames": 45,
+        "scale": 0.3489314096906053,
+        "metric_scale": 2.8871692275933265,
+        "translation_units": "metres",
+        "ate_rmse_cm": 3.3764208705269345,
+        "rpe_step": {
+          "delta_samples": 1,
+          "delta_frames": 10.0,
+          "n_pairs": 44,
+          "trans_rmse_cm": 1.569349909298117,
+          "rot_rmse_deg": 0.4960517400135427
+        },
+        "rpe_1s": {
+          "delta_samples": 3,
+          "delta_frames": 31.0,
+          "n_pairs": 42,
+          "trans_rmse_cm": 3.0978826726959094,
+          "rot_rmse_deg": 1.045564699438067
+        },
+        "drift": {
+          "final_trans_cm": 15.337389468132049,
+          "final_rot_deg": 6.028007799961613,
+          "final_trans_pct": 5.105162920158923,
+          "max_trans_cm": 15.337389468132049,
+          "path_length_m": 3.0042899135635412
+        }
+      },
+      "kind": "pseudo_gt",
+      "metric_scale_source": "arkit_sim3"
+    },
+    "arkit": {
+      "se3": {
+        "alignment": "se3",
+        "n_frames": 450,
+        "scale": 1.0,
+        "metric_scale": 1.0,
+        "translation_units": "metres",
+        "ate_rmse_cm": 3.707269768404893,
+        "rpe_step": {
+          "delta_samples": 1,
+          "delta_frames": 1.0,
+          "n_pairs": 449,
+          "trans_rmse_cm": 0.5588345450308648,
+          "rot_rmse_deg": 0.18464949067527955
+        },
+        "rpe_1s": {
+          "delta_samples": 30,
+          "delta_frames": 30.0,
+          "n_pairs": 420,
+          "trans_rmse_cm": 2.8252372168078033,
+          "rot_rmse_deg": 1.0242971604390234
+        },
+        "drift": {
+          "final_trans_cm": 13.738410801021192,
+          "final_rot_deg": 6.034673140788527,
+          "final_trans_pct": 4.4328714130729985,
+          "max_trans_cm": 13.871808131190042,
+          "path_length_m": 3.099212569195035
+        }
+      },
+      "sim3": {
+        "alignment": "sim3",
+        "n_frames": 450,
+        "scale": 1.0072331856384398,
+        "metric_scale": 1.0,
+        "translation_units": "metres",
+        "ate_rmse_cm": 3.6680579812151883,
+        "rpe_step": {
+          "delta_samples": 1,
+          "delta_frames": 1.0,
+          "n_pairs": 449,
+          "trans_rmse_cm": 0.5630230294139627,
+          "rot_rmse_deg": 0.18464949067527955
+        },
+        "rpe_1s": {
+          "delta_samples": 30,
+          "delta_frames": 30.0,
+          "n_pairs": 420,
+          "trans_rmse_cm": 2.8699629516236818,
+          "rot_rmse_deg": 1.0242971604390234
+        },
+        "drift": {
+          "final_trans_cm": 14.048736171359339,
+          "final_rot_deg": 6.034673140788527,
+          "final_trans_pct": 4.5330018053612395,
+          "max_trans_cm": 14.092785040285902,
+          "path_length_m": 3.099212569195035
+        }
+      },
+      "kind": "arkit",
+      "metric_scale_source": "metric"
+    }
+  }
+}

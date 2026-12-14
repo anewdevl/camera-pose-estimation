@@ -1,0 +1,12 @@
+kind,n,share_no_structure_within_20px,share_st_below_struct_thresh,median_st_at_query,age_lo,age_hi,median,ci_lo,ci_hi,frac_below_0_8
+query_points_on_plane,1685,0.605935,0.760831,3.9854e-06,,,,,,
+query_near_structure,2869,,,,0,5,0.857643,0.84307,0.87421,0.365633
+query_near_structure,12163,,,,5,30,0.935353,0.927963,0.942582,0.247718
+query_near_structure,39610,,,,30,120,0.920545,0.916173,0.924833,0.228048
+query_near_structure,30612,,,,120,400,0.882769,0.859467,0.901713,0.39184
+query_near_structure,95610,,,,400,1000000,0.965146,0.958865,0.970571,0.223167
+query_far_from_structure,4177,,,,0,5,0.719792,0.697781,0.738768,0.595882
+query_far_from_structure,16340,,,,5,30,0.844815,0.835216,0.855795,0.434211
+query_far_from_structure,39838,,,,30,120,0.835278,0.823335,0.845801,0.443898
+query_far_from_structure,33870,,,,120,400,0.709896,0.67519,0.740341,0.590965
+query_far_from_structure,143037,,,,400,1000000,0.836204,0.826679,0.845312,0.449422

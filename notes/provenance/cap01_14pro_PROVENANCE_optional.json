@@ -1,0 +1,32 @@
+{
+  "note": "BootsTAPIR / LocoTrack run offline at 256x256 on the query points of the cached CoTracker3 tracks",
+  "capture": "cap01_14pro",
+  "imported_at": "2026-11-14T23:44:12.790064+00:00",
+  "source_root": "<earlier implementation>/trackers/cap01_14pro",
+  "segments": {
+    "easy": {
+      "source": "<earlier implementation>/trackers/cap01_14pro/easy",
+      "copied": {},
+      "skipped": {
+        "tracks_tapir.npz": "not at the source",
+        "tracks_locotrack.npz": "not at the source"
+      }
+    },
+    "medium": {
+      "source": "<earlier implementation>/trackers/cap01_14pro/medium",
+      "copied": {},
+      "skipped": {
+        "tracks_tapir.npz": "not at the source",
+        "tracks_locotrack.npz": "not at the source"
+      }
+    },
+    "hard": {
+      "source": "<earlier implementation>/trackers/cap01_14pro/hard",
+      "copied": {},
+      "skipped": {
+        "tracks_tapir.npz": "not at the source",
+        "tracks_locotrack.npz": "not at the source"
+      }
+    }
+  }
+}

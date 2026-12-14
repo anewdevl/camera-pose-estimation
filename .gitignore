@@ -1,0 +1,17 @@
+# Not in the repository: raw captures, cached model outputs, model code, environment
+data/
+cache/
+third_party/
+.venv/
+
+# Python and OS artefacts
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Generated, not committed
+colab_bundle.zip
+results/_logs/
+*.log
+/report/

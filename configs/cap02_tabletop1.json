@@ -1,0 +1,16 @@
+{
+  "capture": "data/cap02_tabletop1",
+  "device": "iPhone 14 Pro",
+  "segments": {
+    "full": {
+      "start": 0,
+      "end": 846,
+      "note": "one object (bottle) on a plain table, 0.25 m range"
+    }
+  },
+  "depth": {
+    "min_conf": 2,
+    "max_depth": 4.5,
+    "edge_px": 2
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "note": "Supplement to PROVENANCE_colab.json. cache/cap04_tabletop3/full/tracks_fromscratch.npz (scripts/track.py run end to end on a Colab A100) was rejected by scripts/import_colab.py because it is not on the same query points as tracks.npz, and was copied into the cache by hand, so the import record has no hash for it. The hash below was computed from the cached file by the second verification pass (notes/verification.md, 'Later additions', C).",
+  "file": "cap04_tabletop3/full/tracks_fromscratch.npz",
+  "sha256": "e5e72061f3bdd1e95ff2321d3dbcfabc2e52fbb3c982b03a9a1bfaa21a597572"
+}

@@ -1,0 +1,128 @@
+{
+  "note": "Copy of cache/cap01_14pro/PROVENANCE.json with local paths replaced: '<earlier implementation>/' is the output folder of an earlier implementation of the same baseline, from which these files were copied into the cache (it is not part of this repository). Sizes and sha256 hashes are those of the files in the cache. See notes/data_and_cache.md.",
+  "capture": "cap01_14pro",
+  "imported_at": "2026-11-14T23:09:21.771246+00:00",
+  "source_root": "<earlier implementation>/cap01_14pro",
+  "segments": {
+    "easy": {
+      "source": "<earlier implementation>/cap01_14pro/easy",
+      "copied": {
+        "tracks.npz": {
+          "source": "<earlier implementation>/cap01_14pro/easy/tracks.npz",
+          "bytes": 10843991,
+          "sha256": "9843e69762f95ac6b05ff36817260c91898e4af81755b01e72a7efb3e5656950"
+        },
+        "traj_arkit.npz": {
+          "source": "<earlier implementation>/cap01_14pro/easy/traj_arkit.npz",
+          "bytes": 42470,
+          "sha256": "76c5c29a4fa21f4768bb544ee1f83b79d5c8e0381139fedd550b370a4d385d07"
+        },
+        "traj_pgt_mapanything_k.npz": {
+          "source": "<earlier implementation>/cap01_14pro/easy/traj_pgt_mapanything_k.npz",
+          "bytes": 7481,
+          "sha256": "5bcd3f5de2d15593ec204e3dde81c9b62818f4494bf5bfdc9f50dfedaa9b223a"
+        },
+        "traj_pgt_mapanything_kd.npz": {
+          "source": "<earlier implementation>/cap01_14pro/easy/traj_pgt_mapanything_kd.npz",
+          "bytes": 7477,
+          "sha256": "1cac58c3047b15a0e4577e515710fc0a4552c8e5a65879cc1c7ae11b91e70d10"
+        },
+        "traj_pgt_pi3x_k.npz": {
+          "source": "<earlier implementation>/cap01_14pro/easy/traj_pgt_pi3x_k.npz",
+          "bytes": 7481,
+          "sha256": "e3d792c1ded0efdb3e9e87e4b3688bb1fd692d4e079bb6ca108abb13e6101b95"
+        },
+        "traj_pgt_vggt.npz": {
+          "source": "<earlier implementation>/cap01_14pro/easy/traj_pgt_vggt.npz",
+          "bytes": 7481,
+          "sha256": "792f285f131cee129e1e2f599f606303b7a7c24ef0a8dd5fcb0f32b429754c93"
+        }
+      },
+      "linked": {
+        "depth_promptda": "<earlier implementation>/cap01_14pro/easy/depth_promptda",
+        "depth_vda": "<earlier implementation>/cap01_14pro/easy/depth_vda"
+      },
+      "missing": []
+    },
+    "medium": {
+      "source": "<earlier implementation>/cap01_14pro/medium",
+      "copied": {
+        "tracks.npz": {
+          "source": "<earlier implementation>/cap01_14pro/medium/tracks.npz",
+          "bytes": 10697667,
+          "sha256": "688514989ef14db592c3a055cad526dcc800c97a43abe7a44cc2363ba25bd785"
+        },
+        "traj_arkit.npz": {
+          "source": "<earlier implementation>/cap01_14pro/medium/traj_arkit.npz",
+          "bytes": 42689,
+          "sha256": "cbc604eb631c324af03c311a12da1383529c7c0b099e1a17577da62e0a34b0cf"
+        },
+        "traj_pgt_mapanything_k.npz": {
+          "source": "<earlier implementation>/cap01_14pro/medium/traj_pgt_mapanything_k.npz",
+          "bytes": 7481,
+          "sha256": "7cbadf6d1df6f6d8af024ce456b2464365f223c41cf31435193c0673ed9a5f63"
+        },
+        "traj_pgt_mapanything_kd.npz": {
+          "source": "<earlier implementation>/cap01_14pro/medium/traj_pgt_mapanything_kd.npz",
+          "bytes": 7481,
+          "sha256": "531d86916e06d936cea11e31bec0c617620df0a7f396198350522dd9ef6ac0db"
+        },
+        "traj_pgt_pi3x_k.npz": {
+          "source": "<earlier implementation>/cap01_14pro/medium/traj_pgt_pi3x_k.npz",
+          "bytes": 7477,
+          "sha256": "56e5e13e3a40e3ab3b013b99f236eacf38a73aa8e3ba197f2aceb05527c82dfc"
+        },
+        "traj_pgt_vggt.npz": {
+          "source": "<earlier implementation>/cap01_14pro/medium/traj_pgt_vggt.npz",
+          "bytes": 7481,
+          "sha256": "017dbb56cac9597ae6710b669b7fd3f2e5cb4e842dd315b23dcb695f5e580386"
+        }
+      },
+      "linked": {
+        "depth_promptda": "<earlier implementation>/cap01_14pro/medium/depth_promptda",
+        "depth_vda": "<earlier implementation>/cap01_14pro/medium/depth_vda"
+      },
+      "missing": []
+    },
+    "hard": {
+      "source": "<earlier implementation>/cap01_14pro/hard",
+      "copied": {
+        "tracks.npz": {
+          "source": "<earlier implementation>/cap01_14pro/hard/tracks.npz",
+          "bytes": 10866948,
+          "sha256": "91282922d6c725d336385bba370b9bf76863ba523df5064fdabf39fc32dc2d70"
+        },
+        "traj_arkit.npz": {
+          "source": "<earlier implementation>/cap01_14pro/hard/traj_arkit.npz",
+          "bytes": 42640,
+          "sha256": "a5e18ea5fd21196010ca41fbbcc49cafa0ddfe03996ac5a0c39eb7e52a485ceb"
+        },
+        "traj_pgt_mapanything_k.npz": {
+          "source": "<earlier implementation>/cap01_14pro/hard/traj_pgt_mapanything_k.npz",
+          "bytes": 7481,
+          "sha256": "3c231a020efec0613e273f117acd8c386c960546d7844d6dfe234657a58bef69"
+        },
+        "traj_pgt_mapanything_kd.npz": {
+          "source": "<earlier implementation>/cap01_14pro/hard/traj_pgt_mapanything_kd.npz",
+          "bytes": 7481,
+          "sha256": "5fca2f203fd647cd67695ee638c25c0023615c4d0b61fdc8075808a60afc1a2e"
+        },
+        "traj_pgt_pi3x_k.npz": {
+          "source": "<earlier implementation>/cap01_14pro/hard/traj_pgt_pi3x_k.npz",
+          "bytes": 7477,
+          "sha256": "3fde0c0e100e81ccdd2be5f94ab1d87317741bbeb5edeff6051b83e3ce7f49bb"
+        },
+        "traj_pgt_vggt.npz": {
+          "source": "<earlier implementation>/cap01_14pro/hard/traj_pgt_vggt.npz",
+          "bytes": 7481,
+          "sha256": "ef08f7c77db0a5d6e57fbedc7e9f58570744fd5869bc4ef8b997eec758c50424"
+        }
+      },
+      "linked": {
+        "depth_promptda": "<earlier implementation>/cap01_14pro/hard/depth_promptda",
+        "depth_vda": "<earlier implementation>/cap01_14pro/hard/depth_vda"
+      },
+      "missing": []
+    }
+  }
+}

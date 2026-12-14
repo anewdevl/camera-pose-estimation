@@ -1,0 +1,30 @@
+{
+  "tracks": "tracks.npz",
+  "depth": {
+    "source": "lidar",
+    "sampling": "bilinear",
+    "lidar_confidence_with_model_depth": false
+  },
+  "filters": {
+    "visibility": true,
+    "track_conf_min": null,
+    "depth_min": 0.0,
+    "depth_max": "capture",
+    "lidar_conf_min": "capture",
+    "edge_tol": 0.05,
+    "edge_band_m": null
+  },
+  "solver": {
+    "method": "ransac_kabsch",
+    "refit": true,
+    "thresh": 0.03,
+    "iters": 256,
+    "min_inliers": 6,
+    "seed": 0
+  },
+  "chaining": {
+    "mode": "keyframe",
+    "kf_step": 5,
+    "step": 1
+  }
+}

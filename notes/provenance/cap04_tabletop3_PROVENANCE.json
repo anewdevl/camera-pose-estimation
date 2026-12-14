@@ -1,0 +1,43 @@
+{
+  "note": "Copy of cache/cap04_tabletop3/PROVENANCE.json with local paths replaced: '<earlier implementation>/' is the output folder of an earlier implementation of the same baseline, from which these files were copied into the cache (it is not part of this repository). Sizes and sha256 hashes are those of the files in the cache. See notes/data_and_cache.md.",
+  "capture": "cap04_tabletop3",
+  "imported_at": "2026-11-15T01:29:23.362365+00:00",
+  "source_root": "<earlier implementation>/cap04_tabletop3",
+  "segments": {
+    "full": {
+      "source": "<earlier implementation>/cap04_tabletop3/full",
+      "copied": {
+        "tracks.npz": {
+          "source": "<earlier implementation>/cap04_tabletop3/full/tracks.npz",
+          "bytes": 14848955,
+          "sha256": "384c0dbb1f454cd9a123af9fd57d72c442ace85b17d03fd899c00c63d490f0fe"
+        },
+        "traj_pgt_mapanything_k.npz": {
+          "source": "<earlier implementation>/cap04_tabletop3/full/traj_pgt_mapanything_k.npz",
+          "bytes": 6912,
+          "sha256": "59abc44b8cef0959053d7da8cb5c783e73f621df679b88649b580d1fcd231326"
+        },
+        "traj_pgt_mapanything_kd.npz": {
+          "source": "<earlier implementation>/cap04_tabletop3/full/traj_pgt_mapanything_kd.npz",
+          "bytes": 6917,
+          "sha256": "7713e701017633399d3ba7f44e54c918de80199dbe56f71df397dfe72499f001"
+        },
+        "traj_pgt_pi3x_k.npz": {
+          "source": "<earlier implementation>/cap04_tabletop3/full/traj_pgt_pi3x_k.npz",
+          "bytes": 6906,
+          "sha256": "842d28182188bc279032d58fd93c0a6a378382787ba4dcf5fe894fa320a0a92f"
+        },
+        "traj_pgt_vggt.npz": {
+          "source": "<earlier implementation>/cap04_tabletop3/full/traj_pgt_vggt.npz",
+          "bytes": 6894,
+          "sha256": "3b65174725b32d276a1b0adab13f751e30c623ea827cddd6391f2c1fba8f983c"
+        }
+      },
+      "linked": {},
+      "missing": [
+        "traj_arkit.npz",
+        "depth_*"
+      ]
+    }
+  }
+}

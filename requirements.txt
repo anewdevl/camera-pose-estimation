@@ -1,0 +1,22 @@
+# What this repository imports. Versions are the ones in the virtual environment
+# (`.venv/bin/python -m pip freeze`, Python 3.12) with which every result here was produced.
+
+# --- core: the pipeline, all experiments, the demo, the tests (CPU only) ---
+numpy==2.5.4
+scipy==1.18.1
+opencv-python-headless==5.0.0.93     # imported as cv2
+matplotlib==3.11.2                   # experiment figures
+imageio-ffmpeg==0.6.0                # optional: H.264 demo videos (make_demo.py falls back to OpenCV's mp4v)
+pytest==9.1.1                        # tests only
+
+# --- only for GPU model inference (scripts/track.py, track_alt.py, infer_depth.py) ---
+# Nothing below is needed to reproduce the tables from the cached tracks / depth / pseudo-GT.
+torch==2.14.1
+huggingface_hub==2.3.0               # checkpoint download (scripts/infer_depth.py)
+# Model code is used from source checkouts in third_party/, not from pip; the commits used on
+# Colab are recorded in notes/provenance/PROVENANCE_colab.json and scripts/colab/setup_colab.py:
+#   CoTracker3 (facebookresearch/co-tracker)   scripts/track.py
+#   BootsTAPIR (google-deepmind/tapnet)        scripts/track_alt.py
+#   LocoTrack  (KU-CVLAB/LocoTrack)            scripts/track_alt.py
+#   PromptDA   (DepthAnything/PromptDA)        scripts/infer_depth.py
+#   Video Depth Anything (DepthAnything/Video-Depth-Anything)   scripts/infer_depth.py

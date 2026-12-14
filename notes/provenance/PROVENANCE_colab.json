@@ -1,0 +1,190 @@
+{
+ "source": "Google Colab, NVIDIA A100 40 GB, run with this repository's own scripts/track_alt.py and scripts/infer_depth.py (code bundle of 2026-11-14)",
+ "model_code": {
+  "tapnet": "google-deepmind/tapnet@730cda1c",
+  "LocoTrack": "KU-CVLAB/LocoTrack@3385a233",
+  "PromptDA": "DepthAnything/PromptDA@9161547c",
+  "Video-Depth-Anything": "DepthAnything/Video-Depth-Anything@4f5ae231 (metric, Base, streaming)"
+ },
+ "peak_gpu_memory_mib": {
+  "trackers (TAPIR+LocoTrack, all clips)": 27884,
+  "depth (PromptDA+VDA-Base)": 4266
+ },
+ "archives": {
+  "dtp_tracks.zip": "5fd954bfff14257cd6b80bdae28489ab43500fc4afa0b1c097a6fb4d0bedbbea",
+  "dtp_depth.zip": "8e6a214781ada03c380ccab99f804de8c4d4fc6f84c58b08a5e3f2981253ead1"
+ },
+ "note": "query points of every tracks_tapir/tracks_locotrack file verified equal to the CoTracker3 tracks.npz; depth frame_idx verified equal to the tracks' frames",
+ "files": {
+  "cap01_14pro/easy/tracks_locotrack.npz": "a8ad8a298f353979f2071a796c2bb1fd81ba3bcb6c0e727676ad290c51e8cf20",
+  "cap01_14pro/easy/tracks_tapir.npz": "7a77a85bea90e58d487e121d7565a34ee7f2dec062930758278f6f68dd14b761",
+  "cap01_14pro/hard/tracks_locotrack.npz": "9f99ecd5b615b8dd75be4979cf4f2c2562146242aa1e3b24f1d59fdb8076f1e3",
+  "cap01_14pro/hard/tracks_tapir.npz": "b101d1752a1d574e4981aa56583792c95df2eb7022fbbef37a654f2abae45337",
+  "cap01_14pro/medium/tracks_locotrack.npz": "e9de00559669ecc3f05aec5e900dcb3948453ea8abf3ea849677943dd347b40d",
+  "cap01_14pro/medium/tracks_tapir.npz": "79205b9ee58dfb03121fa46508b05e38c42cb900067c56d99a66b3c6137aa46c",
+  "cap02_tabletop1/full/tracks_locotrack.npz": "4d3af19a226246e6a6400ccdd18614c82779f446afa7b340d2101469f65959dc",
+  "cap02_tabletop1/full/tracks_tapir.npz": "2122e5e09ba6909081eb97c17550953319c5d589fcf7cefbcd613acb45ceba94",
+  "cap03_tabletop2/full/tracks_locotrack.npz": "b1facf35d570d47f39b3fcfb57cd83ebdc1deedad234f5ca188dce5e763ce3f4",
+  "cap03_tabletop2/full/tracks_tapir.npz": "9fa7356f279bbee1cbf88ab2b16a0ce9d1e931cd7dbe9a7a74c550dddf6bdda5",
+  "cap04_tabletop3/full/tracks_locotrack.npz": "75eb3a39260f4f8cac129816027cbddb6b2c0b9cc1c9231961c72e92bcc186ed",
+  "cap04_tabletop3/full/tracks_tapir.npz": "e7800747a8743c2f8872036db09ab34725189396dc30dbb57af1205af61c0029",
+  "cap02_tabletop1/full/depth_promptda": "folder (depth.npy, K.npy, frame_idx.npy, notes.json)",
+  "cap02_tabletop1/full/depth_vda": "folder (depth.npy, K.npy, frame_idx.npy, notes.json)",
+  "cap03_tabletop2/full/depth_promptda": "folder (depth.npy, K.npy, frame_idx.npy, notes.json)",
+  "cap03_tabletop2/full/depth_vda": "folder (depth.npy, K.npy, frame_idx.npy, notes.json)",
+  "cap04_tabletop3/full/depth_promptda": "folder (depth.npy, K.npy, frame_idx.npy, notes.json)",
+  "cap04_tabletop3/full/depth_vda": "folder (depth.npy, K.npy, frame_idx.npy, notes.json)"
+ },
+ "imports": [
+  {
+   "archive": "dtp_extra_tracks.zip",
+   "sha256": "9c0380bea223947ec7a24e96574139d3b2364d7c9dfb009f4693a0e321dfe9ba",
+   "bytes": 95444093,
+   "imported_at": "2026-11-15T04:56:16.828491+00:00",
+   "dry_run": false,
+   "imported": {
+    "cap01_14pro/easy/tracks_cotracker3_offline.npz": {
+     "sha256": "38606b93a923c49e1598b960f81912fa665245981d88393d2d946ed5895a1ffd",
+     "bytes": 10907758
+    },
+    "cap01_14pro/hard/tracks_cotracker3_offline.npz": {
+     "sha256": "e3fe4bcc000dbcb699e9f1083e8e0784dbd29f1ae3c4e99d1eddb5cce803bbbc",
+     "bytes": 10695544
+    },
+    "cap01_14pro/medium/tracks_cotracker3_offline.npz": {
+     "sha256": "9034038b3e44ff6a80ed0b2c8c289d349dde6ee05d8b223973944e70e092662d",
+     "bytes": 10722780
+    },
+    "cap02_tabletop1/full/tracks_cotracker3_offline.npz": {
+     "sha256": "aeea423491d0447507cf2753adc157821139d4e368d3c8f604f68d8e473e0418",
+     "bytes": 19041581
+    },
+    "cap03_tabletop2/full/tracks_cotracker3_offline.npz": {
+     "sha256": "e4e5dbe3a61d72c8b88125564354697e205dc2658398015889d1406dd015980e",
+     "bytes": 14485843
+    },
+    "cap04_tabletop3/full/tracks_cotracker3_offline.npz": {
+     "sha256": "b3e4e62df178e5d5c95590fba5fe447795b638b484c2b11da7b94fa798c04811",
+     "bytes": 14729373
+    }
+   },
+   "rejected": {
+    "cap04_tabletop3/full/tracks_fromscratch.npz": "shape (640, 2947, 2) differs from the local tracks (640, 2923, 2)"
+   },
+   "refused": {}
+  },
+  {
+   "archive": "dtp_extra_depth.zip",
+   "sha256": "09ee5757fc60d72b09b12b8cb84d8d4c00f930adebcf03322bd15e52acbc1845",
+   "bytes": 737480210,
+   "imported_at": "2026-11-15T04:56:17.544127+00:00",
+   "dry_run": false,
+   "imported": {
+    "cap01_14pro/easy/depth_vda_large": {
+     "K.npy": {
+      "sha256": "35439d939fd3796917d42c75758ec1472e4e3702abe5286ffa5f1d83af0a48fb",
+      "bytes": 32528
+     },
+     "depth.npy": {
+      "bytes": 171460928
+     },
+     "frame_idx.npy": {
+      "sha256": "7bb35b736cab3c8bf134c078af0f6c53d8b1cfd257e9139924d8680e2efc02f6",
+      "bytes": 3728
+     },
+     "notes.json": {
+      "sha256": "f3d89dc36ac7e787e385ce2f4df030c34392a776db7b36377ec3f1dd5a038e86",
+      "bytes": 1043
+     }
+    },
+    "cap01_14pro/hard/depth_vda_large": {
+     "K.npy": {
+      "sha256": "5213e53d9c73e95c918a0854c63598cb75e1c17758e7c3f78ceee5bcf2585965",
+      "bytes": 32528
+     },
+     "depth.npy": {
+      "bytes": 171460928
+     },
+     "frame_idx.npy": {
+      "sha256": "95070dfb79d4cc76071cf3054e182f39cc079c5c5c58ac455cb68db59edf6247",
+      "bytes": 3728
+     },
+     "notes.json": {
+      "sha256": "cebd3c71404326f738d76474f31a9410997ef4355b1884a1e0c3ece868a7eea4",
+      "bytes": 1035
+     }
+    },
+    "cap01_14pro/medium/depth_vda_large": {
+     "K.npy": {
+      "sha256": "c9b8b375c59a640e451b1e6039339bea82399ea9a7ff785f6579f0dcc8b978cd",
+      "bytes": 32528
+     },
+     "depth.npy": {
+      "bytes": 171460928
+     },
+     "frame_idx.npy": {
+      "sha256": "7140a5c533ad82c711811eb0d470d2a188e098d90af2163c589996a54b76d1e1",
+      "bytes": 3728
+     },
+     "notes.json": {
+      "sha256": "766f5ebaef1f64b866cc6fc4cc9f10e9ed5045f71fd6b465c3f467aac5b89c37",
+      "bytes": 1041
+     }
+    },
+    "cap02_tabletop1/full/depth_vda_large": {
+     "K.npy": {
+      "sha256": "2ab50c514e7d25652c18b9f306c9604d24c25182a35d4c1e036efbe0b40253f9",
+      "bytes": 61040
+     },
+     "depth.npy": {
+      "bytes": 322346432
+     },
+     "frame_idx.npy": {
+      "sha256": "2411de57108cdbff8e6dfe45e15b3d0b570b69b655b6ec47001b2e1095af686c",
+      "bytes": 6896
+     },
+     "notes.json": {
+      "sha256": "83cc07bfbb55b862b2939a630b39c9821025a6244a7c3320341abe83987e8dbf",
+      "bytes": 1041
+     }
+    },
+    "cap03_tabletop2/full/depth_vda_large": {
+     "K.npy": {
+      "sha256": "abc3bc4c7b87ea5a1f1c856e1687609b4fac49247c51ff8613270315f1f14361",
+      "bytes": 45056
+     },
+     "depth.npy": {
+      "bytes": 237759104
+     },
+     "frame_idx.npy": {
+      "sha256": "a244c55f67929d443d9008d43797619e6fe99f51b3f095d59c1dff178e2fb463",
+      "bytes": 5120
+     },
+     "notes.json": {
+      "sha256": "e53a2d761397965b37a46f1992d0bc19df6b5bef9aa4c20f43143ecfa6e53968",
+      "bytes": 1041
+     }
+    },
+    "cap04_tabletop3/full/depth_vda_large": {
+     "K.npy": {
+      "sha256": "fffaabde85eff7a79c51570b8acd680813e963144e6733807203025f8782a4e8",
+      "bytes": 46208
+     },
+     "depth.npy": {
+      "bytes": 243855488
+     },
+     "frame_idx.npy": {
+      "sha256": "26f5a6a33b9459b8447f3746bdedabf694991ad77641e2686b2a23263334cf55",
+      "bytes": 5248
+     },
+     "notes.json": {
+      "sha256": "695234f1f378ea5c974671858cfcdb02bedbc77ee962be52814494654546a49f",
+      "bytes": 1043
+     }
+    }
+   },
+   "rejected": {},
+   "refused": {}
+  }
+ ]
+}

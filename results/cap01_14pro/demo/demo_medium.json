@@ -1,0 +1,179 @@
+{
+  "capture": "cap01_14pro",
+  "segment": "medium",
+  "method": "LiDAR depth + CoTracker3 + RANSAC-Kabsch, keyframe chaining",
+  "trajectory": {
+    "source": "dtp.pipeline.run_on_data with configs/default.json, run by make_demo.py",
+    "saved_file": "results/cap01_14pro/medium/traj_default.npz",
+    "saved_sha256": "0b785e122b39e1324d68057c371054f352a1b9e49d6feb45d4c9f3463b4c56cc",
+    "max_abs_difference_to_saved": 0.0
+  },
+  "config": {
+    "tracks": "tracks.npz",
+    "depth": {
+      "source": "lidar",
+      "sampling": "bilinear",
+      "lidar_confidence_with_model_depth": false
+    },
+    "filters": {
+      "visibility": true,
+      "track_conf_min": null,
+      "depth_min": 0.0,
+      "depth_max": 4.5,
+      "lidar_conf_min": 2,
+      "edge_tol": 0.05,
+      "edge_band_m": null
+    },
+    "solver": {
+      "method": "ransac_kabsch",
+      "refit": true,
+      "thresh": 0.03,
+      "iters": 256,
+      "min_inliers": 6,
+      "seed": 0
+    },
+    "chaining": {
+      "mode": "keyframe",
+      "kf_step": 5,
+      "step": 1
+    }
+  },
+  "n_frames": 450,
+  "frames_in_segment": 450,
+  "source_fps": 29.997188063481467,
+  "n_failed_pairs": 0,
+  "metrics": [
+    {
+      "reference": "pi3x_k",
+      "kind": "pseudo_gt",
+      "label": "Pi3X pseudo-GT",
+      "alignment": "sim3",
+      "n_frames": 45,
+      "ate_rmse_cm": 3.30887309649078,
+      "rpe_1s_trans_cm": 2.7498906364911435,
+      "rpe_1s_rot_deg": 0.976761079186375
+    },
+    {
+      "reference": "mapanything_k",
+      "kind": "pseudo_gt",
+      "label": "MapAnything (K) pseudo-GT",
+      "alignment": "sim3",
+      "n_frames": 45,
+      "ate_rmse_cm": 7.092819785132801,
+      "rpe_1s_trans_cm": 8.100871273801328,
+      "rpe_1s_rot_deg": 2.1913234330985594
+    },
+    {
+      "reference": "mapanything_kd",
+      "kind": "pseudo_gt",
+      "label": "MapAnything (K + depth) pseudo-GT",
+      "alignment": "sim3",
+      "n_frames": 45,
+      "ate_rmse_cm": 6.052011170393822,
+      "rpe_1s_trans_cm": 5.886683168344783,
+      "rpe_1s_rot_deg": 2.26512654810387
+    },
+    {
+      "reference": "vggt",
+      "kind": "pseudo_gt",
+      "label": "VGGT pseudo-GT",
+      "alignment": "sim3",
+      "n_frames": 45,
+      "ate_rmse_cm": 3.3764208705269345,
+      "rpe_1s_trans_cm": 3.0978826726959094,
+      "rpe_1s_rot_deg": 1.045564699438067
+    },
+    {
+      "reference": "arkit",
+      "kind": "arkit",
+      "label": "ARKit (phone's own odometry)",
+      "alignment": "se3",
+      "n_frames": 450,
+      "ate_rmse_cm": 3.707269768404893,
+      "rpe_1s_trans_cm": 2.8252372168078033,
+      "rpe_1s_rot_deg": 1.0242971604390234
+    }
+  ],
+  "metrics_note": "references are not ground truth; pseudo-GT after Sim3 alignment, ARKit after SE3",
+  "references_drawn": {
+    "pi3x_k": "sim3-aligned to the estimate, display only",
+    "arkit": "se3-aligned to the estimate, display only"
+  },
+  "fusion": {
+    "method": "sparse TSDF (dtp.fusion.TSDFVolume)",
+    "depth": "LiDAR",
+    "voxel_m": 0.011,
+    "trunc_m": 0.044,
+    "median_depth_m": 1.3279999494552612,
+    "voxel_rule": "1.5 depth-pixel footprints at the median depth, clipped to (0.003, 0.05) m",
+    "masks": {
+      "min_conf": 2,
+      "max_depth": 4.5,
+      "min_depth": 0.0,
+      "edge_tol": 0.05,
+      "edge_px": 2
+    },
+    "frames_fused": 450,
+    "voxels": 2426558,
+    "surface_points": 511087,
+    "min_weight": 2
+  },
+  "view": {
+    "up": "gravity",
+    "up_vector": [
+      0.028474213694710836,
+      -0.9402433658375666,
+      -0.3393105246686456
+    ],
+    "elevation_deg": 38.0,
+    "distance_m": 8.616128132754362,
+    "drift_deg": 15.0,
+    "swing_deg": 40.0
+  },
+  "video": {
+    "size": [
+      1280,
+      720
+    ],
+    "fps": 14.998594031740733,
+    "stride": 2,
+    "frames": {
+      "fusion": 361,
+      "tracks": 361
+    },
+    "title_seconds": 3.0
+  },
+  "tracks": {
+    "tail_frames": 8,
+    "inlier_observations": 189015,
+    "rejected_observations": 12918,
+    "pairs_with_inlier_count_equal_to_pipeline": 449,
+    "n_pairs": 449
+  },
+  "outputs": {
+    "fusion": "demo_medium_fusion.mp4",
+    "tracks": "demo_medium_tracks.mp4",
+    "still_progress": {
+      "file": "still_medium_progress.png",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "still_final": {
+      "file": "still_medium_final.png",
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "still_tracks": {
+      "file": "still_medium_tracks.png",
+      "size": [
+        1280,
+        720
+      ]
+    }
+  },
+  "seconds": 114.7
+}

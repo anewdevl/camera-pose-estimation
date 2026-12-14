@@ -1,0 +1,16 @@
+kind,gap,n,median,pooled,flow_lo,flow_hi
+gap,1,146865,0.84324,0.830735,,
+gap,2,189864,0.869375,0.817977,,
+gap,5,210222,0.883333,0.805185,,
+gap,10,204907,0.888489,0.757088,,
+gap,30,179480,0.886845,0.613222,,
+flow_magnitude_table,,79455,0.883777,,3,8
+flow_magnitude_off_plane,,57552,0.941504,,3,8
+flow_magnitude_table,,110241,0.89396,,8,15
+flow_magnitude_off_plane,,76390,0.934402,,8,15
+flow_magnitude_table,,107936,0.88875,,15,30
+flow_magnitude_off_plane,,63838,0.922811,,15,30
+flow_magnitude_table,,69081,0.846716,,30,60
+flow_magnitude_off_plane,,34530,0.930215,,30,60
+flow_magnitude_table,,51413,0.897935,,60,1e+09
+flow_magnitude_off_plane,,38203,0.95264,,60,1e+09

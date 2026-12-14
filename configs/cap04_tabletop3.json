@@ -1,0 +1,16 @@
+{
+  "capture": "data/cap04_tabletop3",
+  "device": "iPhone 14 Pro",
+  "segments": {
+    "full": {
+      "start": 0,
+      "end": 640,
+      "note": "three objects on a table with room background, 0.5-0.8 m range"
+    }
+  },
+  "depth": {
+    "min_conf": 2,
+    "max_depth": 4.5,
+    "edge_px": 2
+  }
+}
