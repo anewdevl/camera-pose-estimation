@@ -12,6 +12,10 @@ On top of the pipeline the project compares the three design choices in the prop
 (which points, which solver, how to chain), evaluates against pseudo ground truth from 3D
 foundation models, and diagnoses whether the failures come from the tracks or the depth.
 
+[![Progressive LiDAR reconstruction with the estimated camera path and RGB input](results/figures/reconstruction.gif)](results/cap04_tabletop3/demo/demo_full_fusion.mp4)
+
+[Full reconstruction](results/cap04_tabletop3/demo/demo_full_fusion.mp4) · [3D point tracks](results/cap04_tabletop3/demo/demo_full_tracks.mp4)
+
 - **Figures** - See the [pipeline diagram](results/figures/fig01_pipeline.png),
   [trajectory comparisons](results/figures/fig02_trajectories.png) and [all 13 figures](results/figures/).
 - **Proposal:** [PROPOSAL.md](PROPOSAL.md). **Status per proposal item:**
